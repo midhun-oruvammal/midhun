@@ -1,20 +1,13 @@
-import cart from "@/assets/cart.png";
-import django from "@/assets/django.png";
-import ecommerce from "@/assets/ecommerce.png";
-import homefinder from "@/assets/homefinder.png";
-import tictactoe from "@/assets/tictactoe.png";
-import todo from "@/assets/todo.png";
-
 export const me = {
   name: "Midhun O",
-  role: "Software engineer, full-stack and GenAI",
+  role: "Software engineer, GenAI and full-stack",
   city: "Bengaluru, India",
   email: "midhunprtz@gmail.com",
   phone: "+91 77363 10543",
   linkedin: "https://www.linkedin.com/in/midhun-oruvammal/",
   github: "https://github.com/midhun-o",
   summary:
-    "Full-stack and GenAI engineer with nearly 4 years of experience. I build Node.js backends, React interfaces and AI pipelines for lending, CRM and test automation.",
+    "GenAI and full-stack engineer with nearly 4 years of experience. I build RAG chatbots, LLM document pipelines and AI assistants, along with the React interfaces, Node.js and Python backends and AWS setup that run them.",
 };
 
 export const pipeline = [
@@ -90,7 +83,7 @@ export const jobs = [
         ],
       },
       {
-        name: "E-commerce support assistant",
+        name: "E-commerce RAG chatbot",
         points: [
           "Built the backend for a RAG chatbot that answers product questions, with LangChain ingestion and embedding pipelines and Pinecone vector search.",
           "Used OpenAI function calling and custom LangChain tools to connect the assistant to REST APIs.",
@@ -109,17 +102,34 @@ export const skills = [
   { group: "Cloud and tools", items: ["AWS ECS", "EC2", "S3", "Lambda", "CloudFront", "Docker", "Playwright", "Jest", "Chrome extensions", "Postman", "Jira", "Git"] },
 ];
 
-export const builds = [
-  { name: "AI home recommender", text: "Describe the home you want and get matching listings.", stack: "Next.js, LlamaIndex, Pinecone, MongoDB, OpenAI, Flask", image: homefinder, links: [["Watch demo", "/files/homefinder-demo.mp4"], ["Architecture", "/files/HomeHunt_Architecture.pdf"]] },
-  { name: "E-commerce store", text: "Product listing, cart, wishlist and API in one app.", stack: "React, Node.js, MySQL", image: ecommerce, links: [["Live", "https://easycart-bay.vercel.app/"], ["Code", "https://github.com/midhun-o/e-commerce"]] },
-  { name: "Django store", text: "An online shop built on the Django framework.", stack: "Python, Django", image: django, links: [["Code", "https://github.com/leo2op/shopping_cart"]] },
-  { name: "Shopping cart", text: "Sorting, filters and a cart, all through direct DOM updates.", stack: "jQuery", image: cart, links: [["Live", "https://midhun-oruvammal.github.io/shopping-cart-jQuery/"], ["Code", "https://github.com/midhun-oruvammal/shopping-cart-jQuery"]] },
-  { name: "Tic-tac-toe", text: "The classic game against an AI opponent.", stack: "JavaScript", image: tictactoe, links: [["Play", "https://midhun-oruvammal.github.io/tictactoe/"], ["Code", "https://github.com/midhun-oruvammal/tictactoe"]] },
-  { name: "To-do list", text: "Create, edit and delete tasks quickly.", stack: "JavaScript", image: todo, links: [["Live", "https://midhun-oruvammal.github.io/todo-list/"], ["Code", "https://github.com/midhun-oruvammal/todo-list"]] },
-];
+export const workIntro = {
+  title: "Projects I have worked on",
+  text: "These are products I helped build in my jobs at two companies. The code is private, so here is what each one does and the part I built.",
+  companies: [
+    {
+      name: "MetaZ Digital",
+      dates: "Nov 2024 – present",
+      projects: [
+        { id: "loans", name: "Loan origination system", text: "Processes loan applications, from documents to review" },
+        { id: "tests", name: "Test Suite AI", text: "Writes and runs software tests with AI" },
+        { id: "bank", name: "Bank statement analysis", text: "Finds patterns and risks in transactions" },
+      ],
+    },
+    {
+      name: "Coddle Technologies",
+      dates: "Jun 2023 – Oct 2024",
+      projects: [
+        { id: "crm", name: "CRM onboarding", text: "Takes a new lead to a signed customer" },
+        { id: "chatbot", name: "E-commerce RAG chatbot", text: "Answers shoppers’ product questions" },
+      ],
+    },
+  ],
+};
 
 export const work = {
   tests: {
+    id: "tests",
+    company: "MetaZ Digital",
     title: "Test Suite AI",
     text: "A platform that turns requirements and recorded browser sessions into working tests. A Chrome extension captures the flow, a RAG pipeline writes the test cases, and Codex SDK with Playwright MCP inspects the page and generates the scripts.",
     stack: "Node.js, FastAPI, MongoDB, LangChain, ChromaDB, Redis/RQ, AWS S3",
@@ -129,15 +139,27 @@ export const work = {
     ],
   },
   bank: {
+    id: "bank",
+    company: "MetaZ Digital",
     title: "Bank statement analysis",
     text: "Backend pipelines that read large sets of banking transactions for credit assessment. They pull out parties, dates and amounts, then spot recurring payments, self-transfers and related-party transactions.",
     stack: "Python, Pandas, LLM-assisted classification",
     stats: [{ value: 40, label: "less time analysing transactions" }],
   },
   crm: {
+    id: "crm",
+    company: "Coddle Technologies",
     title: "CRM onboarding",
     text: "The path from new lead to signed customer. The system generates the contract as a PDF, sends it for e-signature, listens for the signing webhook and moves the customer to the next step by itself.",
     stack: "Node.js, Express, React, Yousign, SendGrid",
+    stats: [],
+  },
+  chatbot: {
+    id: "chatbot",
+    company: "Coddle Technologies",
+    title: "E-commerce RAG chatbot",
+    text: "An AI assistant that answers shoppers’ product questions. I built the backend: product content is split, embedded and searched in Pinecone, so replies come from real store data. OpenAI function calling and custom LangChain tools let it call the store’s REST APIs.",
+    stack: "OpenAI, LangChain, Pinecone, REST APIs",
     stats: [],
   },
 };

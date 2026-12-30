@@ -77,3 +77,19 @@ export function CrmVisual() {
     </Stage>
   );
 }
+
+export function ChatVisual() {
+  return (
+    <Stage className="v-chat">
+      <p className="ask" style={delay(0)}>Do you have waterproof running shoes under ₹4,000?</p>
+      <div className="found" style={delay(1, 900)}>
+        <b>Searching the catalogue</b>
+        <span>Trail Runner</span><span>City Sprint</span><span>Rain Guard</span>
+      </div>
+      <p className="answer" style={delay(2, 900)}>Yes. Rain Guard is waterproof and costs ₹3,499. Shall I check your size?</p>
+      <p className="ask" style={delay(3, 900)}>Size 9, please</p>
+      <p className="answer" style={delay(4, 900)}>Size 9 is in stock.</p>
+      <small>Sample data</small>
+    </Stage>
+  );
+}

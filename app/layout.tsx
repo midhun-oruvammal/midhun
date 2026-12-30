@@ -7,7 +7,7 @@ const display = Anybody({ subsets: ["latin"], axes: ["wdth"], variable: "--font-
 const text = Instrument_Sans({ subsets: ["latin"], variable: "--font-text" });
 
 const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-const title = "Midhun O | Full-stack and GenAI engineer";
+const title = "Midhun O | GenAI and full-stack engineer";
 
 export const metadata: Metadata = {
   metadataBase: new URL(host ? `https://${host}` : "http://localhost:3000"),
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
-export const viewport: Viewport = { themeColor: "#1b3df5" };
+export const viewport: Viewport = { themeColor: "#005a5f" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

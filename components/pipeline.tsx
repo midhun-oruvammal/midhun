@@ -20,11 +20,12 @@ export function Pipeline() {
   });
 
   return (
-    <section className="pipe" ref={ref} aria-labelledby="pipe-title">
+    <section className="pipe" id="loans" ref={ref} aria-labelledby="pipe-title">
       <div className="pipe-pin">
         <div className="pipe-text">
-          <h2 id="pipe-title">How a loan document becomes a decision</h2>
-          <p className="pipe-intro">An event-driven pipeline I designed for a loan origination system.</p>
+          <p className="at">Project at MetaZ Digital</p>
+          <h2 id="pipe-title">Loan origination system</h2>
+          <p className="pipe-intro">A platform that handles loan applications. I designed the pipeline that reads and checks each applicant’s documents. Scroll to follow one through.</p>
           <ol>
             {pipeline.map((s, i) => (
               <li key={s.name} data-on={i === stage} data-done={i < stage}>
